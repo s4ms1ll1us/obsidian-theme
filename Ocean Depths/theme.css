@@ -1,0 +1,147 @@
+/* ============================================================
+   Ocean Depths — an Obsidian theme
+   Palette sourced from josean-dev's WezTerm config
+   ============================================================ */
+
+:root {
+  /* Raw palette */
+  --od-bg:           #011423;
+  --od-bg-alt:       #021c30;
+  --od-bg-elevated:  #022740;
+  --od-selection:    #033259;
+  --od-border:       #214969;
+  --od-fg:           #CBE0F0;
+  --od-fg-muted:     #8AA8C0;
+
+  --od-mint:         #47FF9C;
+  --od-green:        #44FFB1;
+  --od-red:          #E52E2E;
+  --od-yellow:       #FFE073;
+  --od-cyan:         #0FC5ED;
+  --od-cyan-bright:  #24EAF7;
+  --od-purple:       #A277FF;
+}
+
+/* ============================================================
+   DARK MODE — primary target
+   ============================================================ */
+.theme-dark {
+  /* Backgrounds */
+  --background-primary:         var(--od-bg);
+  --background-primary-alt:     var(--od-bg-alt);
+  --background-secondary:       var(--od-bg-alt);
+  --background-secondary-alt:   var(--od-bg-elevated);
+  --background-modifier-border: var(--od-border);
+  --background-modifier-border-hover:  #2d5a7e;
+  --background-modifier-border-focus:  var(--od-mint);
+  --background-modifier-hover:  rgba(71, 255, 156, 0.08);
+  --background-modifier-active-hover: rgba(71, 255, 156, 0.15);
+  --background-modifier-form-field: var(--od-bg-elevated);
+  --background-modifier-success: rgba(68, 255, 177, 0.15);
+  --background-modifier-error:   rgba(229, 46, 46, 0.2);
+
+  /* Text */
+  --text-normal:   var(--od-fg);
+  --text-muted:    var(--od-fg-muted);
+  --text-faint:    #5a7a93;
+  --text-on-accent: var(--od-bg);
+  --text-error:    var(--od-red);
+  --text-success:  var(--od-green);
+  --text-selection: var(--od-selection);
+  --text-highlight-bg: rgba(255, 224, 115, 0.25);
+
+  /* Accent (interactive) */
+  --interactive-accent:        var(--od-mint);
+  --interactive-accent-hover:  var(--od-green);
+  --interactive-normal:        var(--od-bg-elevated);
+  --interactive-hover:         #033f66;
+
+  /* Links */
+  --link-color:           var(--od-cyan-bright);
+  --link-color-hover:     var(--od-mint);
+  --link-unresolved-color: var(--od-purple);
+  --link-external-color:  var(--od-cyan);
+
+  /* Headings */
+  --h1-color: var(--od-mint);
+  --h2-color: var(--od-cyan-bright);
+  --h3-color: var(--od-cyan);
+  --h4-color: var(--od-purple);
+  --h5-color: var(--od-yellow);
+  --h6-color: var(--od-fg);
+
+  /* Code */
+  --code-background: var(--od-bg-elevated);
+  --code-normal:     var(--od-fg);
+  --code-comment:    #5a7a93;
+  --code-function:   var(--od-cyan-bright);
+  --code-keyword:    var(--od-purple);
+  --code-string:     var(--od-green);
+  --code-value:      var(--od-yellow);
+  --code-operator:   var(--od-mint);
+  --code-property:   var(--od-cyan);
+  --code-tag:        var(--od-red);
+  --code-important:  var(--od-red);
+
+  /* Cursor / caret */
+  --caret-color: var(--od-mint);
+
+  /* Tags */
+  --tag-color:      var(--od-mint);
+  --tag-background: rgba(71, 255, 156, 0.1);
+
+  /* Scrollbar */
+  --scrollbar-bg:           var(--od-bg);
+  --scrollbar-thumb-bg:     var(--od-border);
+  --scrollbar-active-thumb-bg: var(--od-mint);
+
+  /* Blockquotes */
+  --blockquote-border-color: var(--od-mint);
+  --blockquote-background-color: rgba(3, 50, 89, 0.3);
+
+  /* Tables */
+  --table-border-color: var(--od-border);
+  --table-header-background: var(--od-bg-elevated);
+  --table-row-alt-background: rgba(3, 50, 89, 0.2);
+}
+
+/* ============================================================
+   CALLOUTS — tinted with the palette
+   ============================================================ */
+.theme-dark {
+  --callout-note:      15, 197, 237;   /* cyan */
+  --callout-tip:       71, 255, 156;   /* mint */
+  --callout-success:   68, 255, 177;   /* green */
+  --callout-warning:   255, 224, 115;  /* yellow */
+  --callout-important: 162, 119, 255;  /* purple */
+  --callout-error:     229, 46, 46;    /* red */
+  --callout-bug:       229, 46, 46;
+  --callout-quote:     139, 168, 192;
+}
+
+/* ============================================================
+   Small polish touches
+   ============================================================ */
+.theme-dark .workspace-tab-header.is-active {
+  border-bottom: 2px solid var(--od-mint);
+}
+
+.theme-dark .cm-s-obsidian .cm-header-1 { color: var(--od-mint); }
+.theme-dark .cm-s-obsidian .cm-header-2 { color: var(--od-cyan-bright); }
+.theme-dark .cm-s-obsidian .cm-header-3 { color: var(--od-cyan); }
+.theme-dark .cm-s-obsidian .cm-header-4 { color: var(--od-purple); }
+.theme-dark .cm-s-obsidian .cm-header-5 { color: var(--od-yellow); }
+
+.theme-dark .cm-s-obsidian .cm-strong { color: var(--od-yellow); }
+.theme-dark .cm-s-obsidian .cm-em     { color: var(--od-cyan-bright); }
+
+/* ============================================================
+   LIGHT MODE — minimal fallback so nothing breaks
+   ============================================================ */
+.theme-light {
+  --interactive-accent: #00a36a;
+  --interactive-accent-hover: #008a5a;
+  --link-color: #0288b5;
+  --h1-color: #00a36a;
+  --h2-color: #0288b5;
+}
