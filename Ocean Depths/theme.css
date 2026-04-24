@@ -132,8 +132,15 @@
 .theme-dark .cm-s-obsidian .cm-header-4 { color: var(--od-purple); }
 .theme-dark .cm-s-obsidian .cm-header-5 { color: var(--od-yellow); }
 
+/* Bold — editor + reading mode */
 .theme-dark .cm-s-obsidian .cm-strong { color: var(--od-yellow); }
+.theme-dark .markdown-preview-view strong,
+.theme-dark .markdown-rendered strong  { color: var(--od-yellow); }
+
+/* Italic — editor + reading mode */
 .theme-dark .cm-s-obsidian .cm-em     { color: var(--od-cyan-bright); }
+.theme-dark .markdown-preview-view em,
+.theme-dark .markdown-rendered em      { color: var(--od-cyan-bright); }
 
 /* ============================================================
    LIGHT MODE — minimal fallback so nothing breaks
